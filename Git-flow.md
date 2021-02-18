@@ -19,18 +19,18 @@ Go back to local
 4. Check status
 `git status`
 # The second step
-After change your code, you must pull master branch, and mere it with new_branch
-On master branch:
+1. After change your code, you must pull master branch, and mere it with new_branch
+2. On master branch:
 `git pull origin master`
-Check out to new_branch
+3. Check out to new_branch
 `git checkout new_branch`
-Merge master with new_branch
+4. Merge master with new_branch
 `git merge master`
-Fix conflict if it have
-Add all change
+5. Fix conflict if it have
+6. Add all change
 `git add -A`
-Commit changed
+7. Commit changed
 `git commit -m "All conflict have been fixed"`
-Upload to github
+8. Upload to github
 `git push origin new_branch`
-Create new pull request, and merge with master
+9. Create new pull request, and merge with master
