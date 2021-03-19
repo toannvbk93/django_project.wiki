@@ -11,6 +11,8 @@ push content for Dockerfile<br/>
 
 Build DockerFile<br/>
 `docker build - < Dockerfile`<br/>
+Or<br/>
+`docker build .`<br/>
 → Docker will create image on local with id eg: **9736d7eb35b9**<br/>
 For run image:<br/>
 `docker run 9736d7eb35b9`<br/>
