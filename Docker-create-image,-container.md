@@ -35,6 +35,16 @@ Create requirement.txt file
 `pip3 freeze > requirements.txt`
 
 
+Process flow:<br/>
+1. Create Dockerfile, requirement.txt<br/>
+2. Create image with command:<br/>
+`docker build --tag python-docker .`<br/>
+3. Create container:<br/>
+`docker build --tag python-docker .`<br/>
+Or<br/>
+`docker run --publish 8000:5000 python-docker`<br/>
+
+
 
 
 
