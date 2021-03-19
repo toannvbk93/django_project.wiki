@@ -13,6 +13,8 @@ Build DockerFile<br/>
 `docker build - < Dockerfile`<br/>
 Or<br/>
 `docker build .`<br/>
+Or <br/>
+`docker build --tag python-docker .`<br/>
 → Docker will create image on local with id eg: **9736d7eb35b9**<br/>
 For run image:<br/>
 `docker run 9736d7eb35b9`<br/>
@@ -27,6 +29,10 @@ Now, we can pull image from dockerhub:<br/>
 `docker pull toannvbk/django-project:latest`<br/>
 For show pulled image: `docker images`<br/>
 And run image: `docker run toannvbk/django-project`<br/>
+
+Create requirement.txt file
+
+`pip3 freeze > requirements.txt`
 
 
 
